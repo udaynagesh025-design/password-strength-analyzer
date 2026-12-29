@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #080D1A;
+  --color-navy-900: #0E1629;
+  --color-navy-850: #131D33;
+  --color-navy-800: #182542;
+  --color-navy-700: #223357;
+  --color-navy-600: #314773;
+
+  --color-electric-500: #2B7FFF;
+  --color-electric-400: #4F97FF;
+  --color-electric-600: #1D63D8;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #080D1A;
+  color: #E6EDF7;
+  font-family: var(--font-sans);
+}
+
+/* Smooth optical rendering on dark navy surfaces */
+body {
+  letter-spacing: 0.005em;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Windows-style crisp dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080D1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #223357;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #314773;
+}
+
+/* Accessible focus ring matching electric blue theme */
+*:focus-visible {
+  outline: 2px solid #4F97FF;
+  outline-offset: 2px;
+}
+
+/* Custom precision range input */
+input[type="range"].cyber-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].cyber-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #1C2B4B;
+}
+
+input[type="range"].cyber-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -6px;
+  border-radius: 9999px;
+  background: #4F97FF;
+  border: 2px solid #080D1A;
+  box-shadow: 0 0 0 1px rgba(79, 151, 255, 0.45);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].cyber-slider::-webkit-slider-thumb:hover {
+  background: #70ADFF;
+  transform: scale(1.08);
+}
+
+input[type="range"].cyber-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #1C2B4B;
+}
+
+input[type="range"].cyber-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #4F97FF;
+  border: 2px solid #080D1A;
+  box-shadow: 0 0 0 1px rgba(79, 151, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Password Strength Analyzer",
+  "description": "Local desktop-first password strength analyzer, cryptographic generator, and security guide prepared for Electron Windows packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
